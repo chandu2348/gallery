@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Login Page -->
+    <div class="login-page" id="loginPage">
+
+        <div class="welcome-container">
+            <h1 class="welcome-text">
+                💜 Welcome Sachiee 💙
+            </h1>
+
+            <p class="subtitle">
+                Beautiful Memories • Beautiful Moments
+            </p>
+
+          <div class="login-box">
+    <h2>Gallery Login</h2>
+
+    <div class="input-row">
+        <input type="text" id="username" placeholder="Enter Username">
+        <input type="password" id="password" placeholder="Enter Password">
+    </div>
+
+    <button class="login-btn" onclick="login()">Login</button>
+</div>
+
+        </div>
+
+    </div>
+
+    <!-- Gallery Page -->
+    <div class="gallery-page" id="galleryPage">
+
+        <div class="navbar">
+
+            <div class="logo">
+                🌸 Sachiee Gallery
+            </div>
+
+            <div class="nav-right">
+
+                <span class="welcome-nav">
+                    ✨ Welcome Sachiee ✨
+                </span>
+
+                <button class="logout-btn" onclick="logout()">Logout</button>
+
+            </div>
+
+        </div>
+
+        <div class="gallery">
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401528/WhatsApp_Image_2026-06-02_at_5.14.26_PM_1_tmwu7k.jpg" alt="">
+                <div class="overlay">Lavender Dreams</div>
+            </div>
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401528/WhatsApp_Image_2026-06-02_at_5.14.26_PM_tmmp3d.jpg" alt="">
+                <div class="overlay">Ocean Breeze</div>
+            </div>
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401648/WhatsApp_Image_2026-06-02_at_5.14.28_PM_3_zy6esf.jpg" alt="">
+                <div class="overlay">Sunflower Hope</div>
+            </div>
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401648/WhatsApp_Image_2026-06-02_at_5.14.28_PM_p2dk7v.jpg" alt="">
+                <div class="overlay">Blossom Sunset</div>
+            </div>
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401648/WhatsApp_Image_2026-06-02_at_5.14.27_PM_jlqlkp.jpg" alt="">
+                <div class="overlay">Silent Friendship</div>
+            </div>
+
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401648/WhatsApp_Image_2026-06-02_at_5.14.28_PM_1_ivrw3y.jpg" alt="">
+                <div class="overlay">Moonlight Thoughts</div>
+            </div>
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401647/WhatsApp_Image_2026-06-02_at_5.14.28_PM_2_uwkod2.jpg" alt="">
+                <div class="overlay">peacefull Thoughts</div>
+            </div>
+            <div class="card">
+                <img src="https://res.cloudinary.com/duhflad9p/image/upload/v1780401646/WhatsApp_Image_2026-06-02_at_5.14.27_PM_1_eblsr1.jpg" alt="">
+                <div class="overlay">sunflower</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modalImg" alt="">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
